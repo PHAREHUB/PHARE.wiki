@@ -1,4 +1,4 @@
-Welcome to the PHARE wiki!
+# PHARE
 
 
-[development](development)
+- [development](development)
