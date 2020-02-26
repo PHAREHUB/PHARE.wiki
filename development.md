@@ -1,1 +1,3 @@
 # Development Wiki
+
+* [ResourcesManager](resourcesmanager)
