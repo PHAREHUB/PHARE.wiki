@@ -1,6 +1,6 @@
 1. Dimension 2 :
 
-* [Order 1](exactSplit/splitDim2Order1.pdf)
+* [Order 1](SplitOrder1)
 * [Order 2](exactSplit/splitDim2Order2.pdf)
 * [Order 3](exactSplit/splitDim2Order3.pdf)
 
