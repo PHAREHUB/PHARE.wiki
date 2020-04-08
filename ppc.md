@@ -30,7 +30,7 @@ then moments are deposited on the grid
 ### Predictor-2 :
 
 * **B**p2[`n+1`] with Maxwell-Faraday using **B**[`n`] \& **E**p1[`n+1/2`]
-* **J**p2[`n+1`] with Maxwell-Ampère using Bp2[`n+1`]
+* **J**p2[`n+1`] with Maxwell-Ampère using **B**p2[`n+1`]
 * **E**p2[`n+1`] with Ohm's law using **B**p2[`n+1`], Np[`n+1`], **V**p[`n+1`], **J**p2[`n+1`]
 
 and then build **E** \& **B** at `n+1/2`
