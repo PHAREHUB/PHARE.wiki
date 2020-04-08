@@ -8,7 +8,7 @@ In 3 main steps :
 
 ### Predictor-1 :
 
-* Bp1(**n+1**) with Maxwell-Faraday using B(**n**) \& E(**n**()
+* Bp1(**n+1**) with Maxwell-Faraday using B(**n**) \& E(**n**)
 * Jp1(**n+1**) with Maxwell-Ampère using Bp1(**n+1**)
 * Ep1(**n+1**) with Ohm's law using Bp1(**n+1**), N(**n**), V(**n**), Jp1(**n+1**)
 
