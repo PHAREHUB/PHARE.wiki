@@ -46,7 +46,7 @@ and then build E \& B at **n+1/2**
 so the particles can be pushed at **n+1**
 
 * v(**n+1**) with Newton's law using Bp2(**n+1/2**), Ep2(**n+1/2**) and v(**n**)
-* x(**n+1**) with motion eq. using v(**n+1**)
+* x(**n+1**) with motion eq. using v(**n+1**) and x(**n**)
 
 then moments are deposited on the grid
 
