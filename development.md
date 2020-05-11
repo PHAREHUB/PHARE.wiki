@@ -2,3 +2,4 @@
 
 * [ResourcesManager](resourcesmanager)
 * [exactSplitting](exactSplitting)
+* [PatternDefinition](patterndefinition)
