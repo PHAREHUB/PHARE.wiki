@@ -11,23 +11,23 @@ For a given pattern, all refined particles are sharing the same weight. They all
     - dimension = 3 : (0, 0, 0) associated to `N = 1` particle
 
 * GREEN
-    - dimension = 1 : (1) associated to `N = 2` particles
-    - dimension = 2 : (1, 0) associated to `N = 4` particles
-    - dimension = 3 : (1, 0, 0) associated to `N = 6` particles
+    - dimension = 1 : (a) associated to `N = 2` particles
+    - dimension = 2 : (a, 0) associated to `N = 4` particles
+    - dimension = 3 : (a, 0, 0) associated to `N = 6` particles
 
 * BLUE
-    - dimension = 2 : (1, 1) associated to `N = 4` particles
-    - dimension = 3 : (1, 1, 0) associated to `N = 12` particles
+    - dimension = 2 : (a, a) associated to `N = 4` particles
+    - dimension = 3 : (a, a, 0) associated to `N = 12` particles
 
 * ORANGE
-    - dimension = 3 : (1, 1, 1) associated to `N = 8` particles
+    - dimension = 3 : (a, a, a) associated to `N = 8` particles
 
 * PURPLE
-    - dimension = 2 : (2, 1) associated to `N = 8` particles
-    - dimension = 3 : (2, 1, 0) associated to `N = 24` particles
+    - dimension = 2 : (a, b) associated to `N = 8` particles
+    - dimension = 3 : (a, b, 0) associated to `N = 24` particles
 
 * CYAN
-    - dimension = 3 : (2, 2, 1) associated to `N = 24` particles
+    - dimension = 3 : (a, a, b) associated to `N = 24` particles
 
 
 ## 2 examples
