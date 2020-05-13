@@ -93,13 +93,13 @@ The cases `N = 64` only holds for interpolation order `p = 2`. The cases `N = 12
 ## JUNKYARD
 
 correspondance between the 'colors' used in the pdf for dim=3, order=3, and the above color
-green -> RED
-orange -> GREEN
-cyan -> BLUE
-purple -> GREEN
-grey -> PURPLE
-red -> BLUE
-brown -> CYAN
-lime -> CYAN
-magenta -> ORANGE
-black -> ORANGE
+* green -> RED
+* orange -> GREEN
+* cyan -> BLUE
+* purple -> GREEN
+* grey -> PURPLE
+* red -> BLUE
+* brown -> CYAN
+* lime -> CYAN
+* magenta -> ORANGE
+* black -> ORANGE
