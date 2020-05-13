@@ -27,7 +27,7 @@ For a given pattern, all refined particles are sharing the same weight. They all
     - dimension = 3 : (2, 1, 0) associated to `N = 24` particles
 
 * GREY
-    - dimension = 3 : (2, 2, 1) associated to `N = 16` particles
+    - dimension = 3 : (2, 2, 1) associated to `N = 24` particles
 
 
 ## 2 examples
