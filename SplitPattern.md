@@ -47,9 +47,9 @@ For a given pattern, all refined particles are sharing the same weight. They all
 ## List of pattern at 1D
 
 * `N = 2` : `GREEN`
-* `N = 3` : `RED` + `GREEN`
-* `N = 4` : `GREEN` + `GREEN`
-* `N = 5` : `RED` + `GREEN` + `GREEN`
+* `N = 3` : `RED` + `GREEN` (exact for `p = 1`)
+* `N = 4` : `GREEN` + `GREEN` (exact for `p = 2`)
+* `N = 5` : `RED` + `GREEN` + `GREEN` (exact for `p = 3`)
 
 The cases `N = 4` only holds for interpolation order `p = 2` and `p = 3`. The cases `N = 5` only holds for interpolation order `p = 3`. 
 
@@ -57,17 +57,36 @@ The cases `N = 4` only holds for interpolation order `p = 2` and `p = 3`. The ca
 
 ## List of pattern at 2D
 
-In some cases, the pattern color(s) depend on the interpolation order `p`. In such cases, this value is indicated.
+In some cases, the pattern color(s) depend(s) on the interpolation order `p`. In such cases, the interpolation order is indicated.
 
 * `N = 4` : `BLUE`
 * `N = 5` : `RED` + `BLUE` for for `p = 1`, `RED` + `GREEN` for `p=2` and `p=3`
 * `N = 8` : `GREEN` + `BLUE`
-* `N = 9` : `RED` + `GREEN` + `BLUE`
-* `N = 16` : `BLUE` + `PURPLE` + `BLUE` (exact, only for `p = 2`)
-* `N = 25` : `RED` + `GREEN` + `BLUE` + `GREEN` + `PURPLE` + `BLUE` (exact, only for `p = 3`)
+* `N = 9` : `RED` + `GREEN` + `BLUE` (exact for `p = 1`)
+* `N = 16` : `BLUE` + `PURPLE` + `BLUE` (exact for `p = 2`)
+* `N = 25` : `RED` + `GREEN` + `BLUE` + `GREEN` + `PURPLE` + `BLUE` (exact for `p = 3`)
+
+The cases `N = 16` only holds for interpolation order `p = 2`. The cases `N = 25` only holds for interpolation order `p = 3`. 
 
 
+## List of pattern at 3D
 
+* `N = 6` : `GREEN`
+* `N = 7` : `RED` + `GREEN`
+* `N = 8` : `BLUE`
+* `N = 8` : `RED` + `BLUE`
+* `N = 12` : `ORANGE`
+* `N = 13` : `RED` + `ORANGE`
+* `N = 14` : `GREEN` + `BLUE`
+* `N = 15` : `RED` + `GREEN` + `BLUE`
+* `N = 18` : `GREEN` + `ORANGE`
+* `N = 19` : `RED` + `GREEN` + `ORANGE`
+* `N = 20` : `BLUE` + `ORANGE`
+* `N = 21` : `RED` + `BLUE` + `ORANGE`
+* `N = 26` : `GREEN` + `BLUE` + `ORANGE`
+* `N = 27` : `RED` + `GREEN` + `BLUE` + `ORANGE` (exact for `p = 1`)
+* `N = 64` : `ORANGE` + `GREY` + `GREY` + `ORANGE` +   (exact for `p = 2`)
+* `N = 125` : `RED` + `GREEN` + `BLUE` + `GREEN` + `BLUE` + `PURPLE` + `ORANGE` + `PURPLE` + `PURPLE` + `ORANGE` (exact for `p = 3`)
 
-
+The cases `N = 64` only holds for interpolation order `p = 2`. The cases `N = 125` only holds for interpolation order `p = 3`. 
 
