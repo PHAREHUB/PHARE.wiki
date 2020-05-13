@@ -49,8 +49,9 @@ For a given pattern, all refined particles are sharing the same weight. They all
 * `N = 2` : `GREEN`
 * `N = 3` : `RED` + `GREEN`
 * `N = 4` : `GREEN` + `GREEN`
-* `N = 5` : `RED` + `GREEN` + GREEN`
-The cases `N = 4 only holds for interpolation order `p = 2` and `p = 3`. The cases `N = 5 only holds for interpolation order `p = 3`. 
+* `N = 5` : `RED` + `GREEN` + `GREEN`
+
+The cases `N = 4` only holds for interpolation order `p = 2` and `p = 3`. The cases `N = 5` only holds for interpolation order `p = 3`. 
 
 
 
@@ -58,12 +59,12 @@ The cases `N = 4 only holds for interpolation order `p = 2` and `p = 3`. The cas
 
 In some cases, the pattern color(s) depend on the interpolation order `p`. In such cases, this value is indicated.
 
-* `N = 4` : `` + ``
-* `N = 5` : `` + ``
-* `N = 8` : `` + ``
-* `N = 9` : `` + ``
-* `N = 16` : `` + ``
-* `N = 25` : `` + ``
+* `N = 4` : `BLUE`
+* `N = 5` : `RED` + `BLUE` for for `p = 1`, `RED` + `GREEN` for `p=2` and `p=3`
+* `N = 8` : `GREEN` + `BLUE`
+* `N = 9` : `RED` + `GREEN` + `BLUE`
+* `N = 16` : `BLUE` + `PURPLE` + `BLUE` (exact, only for `p = 2`)
+* `N = 25` : `RED` + `GREEN` + `BLUE` + `GREEN` + `PURPLE` + `BLUE` (exact, only for `p = 3`)
 
 
 
