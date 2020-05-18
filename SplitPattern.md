@@ -34,7 +34,7 @@ For a given pattern, all refined particles are sharing the same weight. They all
 
 ![brown](https://user-images.githubusercontent.com/16555339/82233330-25360a80-9930-11ea-88c7-1b1e7c8d1194.png)
 
-* WHITE (CYAN)
+* WHITE
     - dimension = 3 : `(a, a, b)` associated to `N = 24` particles
 
 
@@ -94,6 +94,6 @@ The cases `N = 16` only holds for interpolation order `p = 2`. The cases `N = 25
 * `N = 26` : `PINK` + `PURPLE` + `ORANGE`
 * `N = 27` : `BLACK` + `PINK` + `PURPLE` + `ORANGE` (exact for `p = 1`)
 * `N = 64` : `ORANGE` + `WHITE` + `WHITE` + `ORANGE` +   (exact for `p = 2`)
-* `N = 125` : `BLACK` + `PINK` + `PURPLE` + `PINK` + `PURPLE` + `PURPLE` + `ORANGE` + `WHITE` + `WHITE` + `ORANGE` (exact for `p = 3`)
+* `N = 125` : `BLACK` + `PINK` + `PURPLE` + `PINK` + `WHITE` + `PURPLE` + `ORANGE` + `WHITE` + `WHITE` + `ORANGE` (exact for `p = 3`)
 
 The cases `N = 64` only holds for interpolation order `p = 2`. The cases `N = 125` only holds for interpolation order `p = 3`. 
