@@ -42,7 +42,7 @@ For a given pattern, all refined particles are sharing the same weight. They all
 
 * PURPLE pattern
     - dimension = 2. The pattern is `(a, a)`, so there are 4 refined particles, defined for a single delta value called `a`. These refined particles are located at
-`(-a, -a) (-a`, +a) (+a, -a) (+a, +a)`
+`(-a, -a) (-a, +a) (+a, -a) (+a, +a)`
 
     - dimension = 3. The pattern is `(a, a, 0)` so there are 12 refined particles, also defined for a single delta value that we also call `a`, located at
 `(-a, -a, 0) (-a, 0, -a) (0, -a, -a) (-a, 0, +a) (-a, +a, 0) (0, -a, +a) (+a, 0, -a) (+a, -a, 0) (0, +a, -a) (+a, +a, 0) (+a, 0, +a) (0, +a, +a)`
