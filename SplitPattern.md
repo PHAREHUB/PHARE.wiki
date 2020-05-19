@@ -28,7 +28,7 @@ For a given pattern, all refined particles are sharing the same weight. They all
 * ORANGE
     - dimension = 3 : `(a, a, a)` associated to `N = 8` particles
 
-* BROWN (PURPLE)
+* BROWN
     - dimension = 2 : `(a, b)` associated to `N = 8` particles
     - dimension = 3 : `(a, b, 0)` associated to `N = 24` particles
 
