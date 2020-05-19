@@ -72,7 +72,7 @@ In some cases, the pattern color(s) depend(s) on the interpolation order `p`. In
 * `N = 8` : `PINK` + `PURPLE`
 * `N = 9` : `BLACK` + `PINK` + `PURPLE` (exact for `p = 1`)
 * `N = 16` : `PURPLE` + `BROWN` + `PURPLE` (exact for `p = 2`)
-* `N = 25` : `BLACK` + `PINK` + `PURPLE` + `PINK` + `PURPLE` + `PURPLE` (exact for `p = 3`)
+* `N = 25` : `BLACK` + `PINK` + `PURPLE` + `PINK` + `BROWN` + `PURPLE` (exact for `p = 3`)
 
 The cases `N = 16` only holds for interpolation order `p = 2`. The cases `N = 25` only holds for interpolation order `p = 3`. 
 
