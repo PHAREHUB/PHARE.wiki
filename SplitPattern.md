@@ -25,7 +25,7 @@ For a given pattern, all refined particles are sharing the same weight. They all
 
 ![purple](https://user-images.githubusercontent.com/16555339/82233310-1e0efc80-9930-11ea-9c5e-843d85983da8.png)
 
-* ORANGE
+* LIME
     - dimension = 3 : `(a, a, a)` associated to `N = 8` particles
 
 * BROWN
@@ -83,17 +83,17 @@ The cases `N = 16` only holds for interpolation order `p = 2`. The cases `N = 25
 * `N = 7` : `BLACK` + `PINK`
 * `N = 8` : `PURPLE`
 * `N = 8` : `BLACK` + `PURPLE`
-* `N = 12` : `ORANGE`
-* `N = 13` : `BLACK` + `ORANGE`
+* `N = 12` : `LIME`
+* `N = 13` : `BLACK` + `LIME`
 * `N = 14` : `PINK` + `PURPLE`
 * `N = 15` : `BLACK` + `PINK` + `PURPLE`
-* `N = 18` : `PINK` + `ORANGE`
-* `N = 19` : `BLACK` + `PINK` + `ORANGE`
-* `N = 20` : `PURPLE` + `ORANGE`
-* `N = 21` : `BLACK` + `PURPLE` + `ORANGE`
-* `N = 26` : `PINK` + `PURPLE` + `ORANGE`
-* `N = 27` : `BLACK` + `PINK` + `PURPLE` + `ORANGE` (exact for `p = 1`)
-* `N = 64` : `ORANGE` + `WHITE` + `WHITE` + `ORANGE` +   (exact for `p = 2`)
-* `N = 125` : `BLACK` + `PINK` + `PURPLE` + `PINK` + `WHITE` + `PURPLE` + `ORANGE` + `WHITE` + `WHITE` + `ORANGE` (exact for `p = 3`)
+* `N = 18` : `PINK` + `LIME`
+* `N = 19` : `BLACK` + `PINK` + `LIME`
+* `N = 20` : `PURPLE` + `LIME`
+* `N = 21` : `BLACK` + `PURPLE` + `LIME`
+* `N = 26` : `PINK` + `PURPLE` + `LIME`
+* `N = 27` : `BLACK` + `PINK` + `PURPLE` + `LIME` (exact for `p = 1`)
+* `N = 64` : `LIME` + `WHITE` + `WHITE` + `LIME` +   (exact for `p = 2`)
+* `N = 125` : `BLACK` + `PINK` + `PURPLE` + `PINK` + `WHITE` + `PURPLE` + `LIME` + `WHITE` + `WHITE` + `LIME` (exact for `p = 3`)
 
 The cases `N = 64` only holds for interpolation order `p = 2`. The cases `N = 125` only holds for interpolation order `p = 3`. 
