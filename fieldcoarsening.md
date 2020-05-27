@@ -95,5 +95,6 @@ Because the sum of the weights is equal to 1, we have :
 x = 1 + 2\*sum(1/(i+1)) with i = 1..(n-1)/2
 
 ### Number of points necessary for correct coarsening operation.
-In PHARE we will limit the refinment ratio to 10, so that we will only need at least 3 ghost node for primal centered data,
-and 1 ghost for dual centered data. (by at least: max of nbrGhost with the given inteprOrder and 3(for primal, and 1 for dual))
+In this document we will limit the refinement ratio to 10, so that we will only need at least 3 ghost node for primal data, and 1 ghost for dual data. (by at least: max of nbrGhost with the given inteprOrder and 3(for primal, and 1 for dual)).
+
+In PHARE we limit the refinement ratio to 2
