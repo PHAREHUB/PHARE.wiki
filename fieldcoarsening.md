@@ -9,6 +9,8 @@ We focus on the coarsening that preserves the centering.
 ## Refinement factor
 The refinement factor (RF) between two levels is a vector of dimension 1, 2 or 3 of which each component is the refinement factor of the associated dimension. For instance RF = (2,4,5) means the mesh size is multiplied by 2, 4 and 5 when passing from the fine to the next coarser level, in the x, y and z dimensions, respectively. The RF can vary in the hierarchy, i.e. can be (2,3,5) between levels 2 and 3, but (2,1,2) between levels 3 and 4.
 
+The following is explained for any refinement factor up to 10. But in PHARE we use 2.
+
 
 ## The interpolation loop
 
@@ -47,6 +49,15 @@ The goal here is to loop on the coarse mesh and find all find indexes  that cont
 
 
 ![image](https://user-images.githubusercontent.com/3200931/83026961-c5c2b380-a02f-11ea-9c31-df2f1417933e.png)
+
+
+In the special case of primal nodes coarsened with refinement ratio 2, where black circles are primal nodes : 
+
+![image](https://user-images.githubusercontent.com/3200931/83028233-6cf41a80-a031-11ea-8c5a-0167464b6cfe.png)
+
+and refinement 2 with dual nodes as blue squares
+
+![image](https://user-images.githubusercontent.com/3200931/83028720-19360100-a032-11ea-9eba-00589d4c9715.png)
 
 
 Two parameters are important:
