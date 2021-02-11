@@ -3,4 +3,4 @@
 
 - [development](development)
 - [numerics](numerics)
-- [tests](tests)
+- [functional tests](functional-tests)
