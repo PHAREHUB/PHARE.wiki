@@ -5,15 +5,15 @@ We consider a two-species three-components plasma consisting of Maxwellian elect
 ### Right-hand resonant mode
 For this mode, only the particle of the beam are resonant (we hence should be able to see loops of trapped particles). With a uniform magnetic field B=1.0 and a 3 component plasma :
 
-- the core plasma : density : 1.0, temperature : 0.5 (so beta is unity)
-- the beam plasma : density : 0.01, bulk velocity : 10.0, temperature = 5.0 (warm beam, that is thermal and bulk speed are somewhat the same)
-- the electron : density : 1.0, temperature : 0.5
+- the core plasma : density : 1.0, temperature : 0.1 (so beta is 0.2)
+- the beam plasma : density : 0.01, bulk velocity : 5.0, temperature = 0.1 (cold beam)
+- the electron : density : 1.0, temperature : 0.1
 
-With these values, the most unstable wave number should be around 0.1, the growth rate and the real frequency should be both equal to 0.12. For positive real frequency, wave number and bulk velocity, the mode is right hand circularly polarized, and propagating in the direction of the beam.
+With these values, the most unstable wave number should be around 0.19, the growth rate should be 0.09 and the real frequency should be 0.19. For positive real frequency, wave number and bulk velocity, the mode is right hand circularly polarized, and propagating in the direction of the beam.
 
-### Left-hand resonant mode
-This mode appears for a sufficiently hot beams (100 time the core temperature) and a moderate bulk velocity (2 alfven velocity). All other parameters are the same as for the right-hand resonant mode. Then the most unstable wave number is 0.15, and the growth rate is 0.004. This mode also propagate along the beam and is left-handed polarized. As for the RhR mode, only the particle of the beam are resonating.
+With these values, the Left-hand Resonant mode is stable, as the beam is too cold ; hence, no particle can resonate as for a k>0 left hand mode, the frequency (and then the particle velocity) are negative.
 
-### Non-resonant mode
-All three component are non-resonant. This mode propagate in the direction opposite to the beam. For the same conditions as the RhR mode, the most unstable wave number is at 0.05, and the growth rate is 0.025.
+The non-resonant mode can exist (with a growth rate 3.7 time smaller than the one of the RhR mode) but is less important as it needs a large beam density and/or a large beam temperature in order to favour this firehose-like mode.
 
+These values are the one coming from **Gary**, "Electromagnetic ion beam instabilities - Hot beams at interplanetary
+shocks", *ApJ*, 1985
